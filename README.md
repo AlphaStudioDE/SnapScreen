@@ -1,3 +1,21 @@
+## SnapScreen XL 1.0.11
+
+**Already installed?** Use **Check for updates** on your panel. Your saved dashboard layouts carry over.
+
+**First installation** · [Windows x64](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.0.11_firmware/SnapScreen-XL-Windows-x64-1.0.11-Dual-P4.zip) · [macOS Apple Silicon](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.0.11_firmware/XL-macOS-arm64-1.0.11.zip) · [macOS Intel](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.0.11_firmware/XL-macOS-x86_64-1.0.11.zip) · [Checksums](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.0.11_firmware/SnapScreen-1.0.11-SHA256SUMS.txt)
+
+Extract the entire archive. The USB wizard detects the ESP32-P4 revision. Choose **SnapScreen → Network** for the current firmware. The Windows ZIP also includes both P4 versions for offline SD installation. SnapScreen is free. PrismFlow requires activation. The macOS installers are not notarized by Apple.
+
+### What's new
+
+- Larger dashboard widgets show more information about print progress, temperatures, files, macros and motion.
+- SnapScreen shows the four native U1 spools and a dedicated Filaments console. PrismFlow adds external changer controls.
+- Satin Ribbon icons and improved guidance for empty dashboards and interrupted installations.
+
+Both hardware builds and desktop installer checks passed. Physical testing of 1.0.11 is pending.
+
+---
+
 # SnapScreen
 
 ## Your printer. Your workspace. One dedicated touchscreen.
