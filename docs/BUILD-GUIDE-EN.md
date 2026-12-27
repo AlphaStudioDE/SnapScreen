@@ -1,3 +1,5 @@
+**Current application** · [SnapScreen XL 1.2.0](https://github.com/AlphaStudioDE/SnapScreen/releases/tag/SnapScreen_1.2.0_firmware). This guide documents the original 1.0.8 panel kit. The 1.2.0 Windows package keeps its USB wizard and includes the new offline firmware. Choose Network to download the current release. Physical validation of 1.2.0 is pending.
+
 # SNAPSCREEN XL 1.0.8
 Free contest edition / Panel build and installation
 22 November 2026 - public 1.0.8 release / network or SD installation

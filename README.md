@@ -1,35 +1,35 @@
-## SnapScreen XL 1.0.12
-
-**Already installed?** Use **Check for updates** on your panel. Your saved dashboard layouts carry over.
-
-**First installation** · [Windows x64](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.0.12_firmware/SnapScreen-XL-Windows-x64-1.0.12-Dual-P4.zip) · [macOS Apple Silicon](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.0.12_firmware/XL-macOS-arm64-1.0.11.zip) · [macOS Intel](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.0.12_firmware/XL-macOS-x86_64-1.0.11.zip) · [Checksums](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.0.12_firmware/SHA256SUMS.txt)
-
-Extract the entire archive. The USB wizard detects the ESP32-P4 revision. Choose **SnapScreen → Network** for the current firmware. The Windows ZIP also includes both P4 versions for offline SD installation. SnapScreen is free. PrismFlow requires activation. The macOS installers are not notarized by Apple.
-
-### 1.0.12
-
-PrismFlow now lets the calibration worker finish CFS Nano parking after insertion. Wait for parking to complete after each filament. The free panel continues to use native U1 controls. The macOS 1.0.11 launcher downloads the latest firmware through Network.
-
-### Previous dashboard improvements
-
-- Larger dashboard widgets show more information about print progress, temperatures, files, macros and motion.
-- SnapScreen shows the four native U1 spools and a dedicated Filaments console. PrismFlow adds external changer controls.
-- Satin Ribbon icons and improved guidance for empty dashboards and interrupted installations.
-
-Both hardware builds and desktop installer checks passed. Physical testing of 1.0.12 is pending.
-
----
-
 # SnapScreen
 
 ## Your printer. Your workspace. One dedicated touchscreen.
 
 **A free ESP32-P4 touchscreen workstation for Snapmaker U1.**
 
-[**Download the complete 1.0.8 kit — both P4 families**](https://github.com/AlphaStudioDE/SnapScreen/releases/latest/download/SnapScreen-XL-Free-Contest-Kit-1.0.8-Dual-P4.zip)
- · [English build guide](https://github.com/AlphaStudioDE/SnapScreen/releases/latest/download/Panel-Guide-EN.pdf)
- · [Instrukcja po polsku](https://github.com/AlphaStudioDE/SnapScreen/releases/latest/download/Panel-Guide-PL.pdf)
- · [Release notes](https://github.com/AlphaStudioDE/SnapScreen/releases/tag/SnapScreen_1.0.8_firmware)
+## SnapScreen XL 1.2.0
+
+**Hardware testing is pending.** Both P4 builds passed local checks. This release has not been tested on physical panels.
+
+On an idle SnapScreen XL panel, open **Settings → Check for updates** and confirm **1.2.0** after restart. Existing installations can update without USB. This release does not update the C6.
+
+| Use case | Downloads |
+| --- | --- |
+| First setup on Windows | [Windows x64, both P4 families](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.2.0_firmware/SnapScreen-XL-Windows-x64-1.2.0-Dual-P4.zip) |
+| First setup on macOS | [Apple Silicon](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.2.0_firmware/XL-macOS-arm64-1.0.11.zip) · [Intel](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.2.0_firmware/XL-macOS-x86_64-1.0.11.zip) |
+| SD update for an installed XL panel | [P4 v1](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.2.0_firmware/SnapScreen-XL-1.2.0-P4-v1-SD.zip) · [P4 v3](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.2.0_firmware/SnapScreen-XL-1.2.0-P4-v3-SD.zip) |
+| Verification and feedback | [SHA-256 checksums](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.2.0_firmware/SHA256SUMS.txt) · [Tester checklist](https://github.com/AlphaStudioDE/SnapScreen/releases/download/SnapScreen_1.2.0_firmware/SnapScreen-1.2.0-Tester-Checklist-EN.txt) |
+
+For a first installation, extract the complete ZIP. SnapScreen is free and uses the four native U1 spool positions. Select **SnapScreen** in the installer. Choose **Network** for the current firmware. The Windows ZIP also includes the offline SD files. Both macOS network launchers retain version 1.0.11 and are not notarized by Apple.
+
+[Release notes](https://github.com/AlphaStudioDE/SnapScreen/releases/tag/SnapScreen_1.2.0_firmware) · [Tester downloads](https://github.com/AlphaStudioDE/SnapScreen/releases/tag/SnapScreen_Tester_Installer) · [Previous release](https://github.com/AlphaStudioDE/SnapScreen/releases/tag/SnapScreen_1.1.2_firmware)
+
+### What changed
+
+- The Filaments console verifies the current step before applying Continue, Finish or Cancel. A timeout cannot cancel a different operation on the same head.
+- Loading and unloading recheck the selected inlet. When a file has no palette, the preview uses the four U1 positions and marks missing colors in gray.
+- If Klipper restarts, the panel discards pending commands and waits for fresh printer data.
+- The panel rechecks the print session before starting a file. It also checks for filament operations before a print or update.
+- Preview colors keep their tool positions, including repeated colors and empty entries. The G-code palette takes priority.
+
+[Panel build guide in English](docs/BUILD-GUIDE-EN.md) · [Instrukcja budowy po polsku](docs/BUILD-GUIDE-PL.md)
 
 SnapScreen brings configurable dashboards, printer controls, file browsing,
 G-code previews, camera viewing, macros and diagnostics to a dedicated
@@ -86,8 +86,7 @@ isolated presentation source**. The images are not proof of a physical print,
 heating, motion, filament loading or calibration test. Printer-specific features
 depend on API/configuration. No printer commands were invoked by capture automation.
 
-**Download note:** the public kit linked above remains **1.0.8**. These 1.0.10
-preview images do not replace that download or claim new-P4 physical acceptance.
+The screenshots above show the earlier 1.0.10 interface. Use the links at the top for the current application.
 
 ### More of your workflow, right beside the printer
 
@@ -133,55 +132,14 @@ Free firmware uses **`snapscreen-free.ssota`** for older P4 and
 **`snapscreen-free-p4v3.ssota`** for the new P4 family. These files are signed
 application packages, not raw USB boot images. Do not flash them at guessed offsets.
 
-**The panel-only 1.0.8 kit is now available for both P4 families.** Download the
-complete ZIP above and extract it. It contains the portable Windows x64 tools,
-both signed offline free packages, English/Polish panel guides and BOM, a logical
-connection diagram and guidance for an AI assistant helping with the build.
+For updates, use the product and P4 family already installed on your panel. The free Windows kit includes the original 1.0.8 setup wizard with the new 1.2.0 application packages. The [archived contest kit](https://github.com/AlphaStudioDE/SnapScreen/releases/tag/SnapScreen_1.0.8_firmware) remains available for reference.
 
-1. Read the guide and run `00-CHECK-FILES.cmd` without accessing a device.
-2. Follow the guide's normal USB or exact reviewed factory-migration route.
-   The helper makes and separately verifies a full backup before writing.
-3. Choose **Install SnapScreen - Free → Continue → Network** on the panel.
-   The signed free 1.0.8 image is selected automatically for the detected P4 family.
-4. For offline installation, copy both free files from `03-Installer/SD-OPTIONAL`
-   to the card root and choose SD instead. Neither route requires a ticket.
-5. Connect to the printer on your local network, verify its identity/status and
-   touch and hold a free dashboard area to add widgets.
-
-The free application filenames remain `snapscreen-free.ssota` (older P4) and
-`snapscreen-free-p4v3.ssota` (new P4). Both are version 1.0.8. Network installation
-needs Internet access; the included SD files provide an offline alternative.
-
-### What is new in 1.0.8?
-
-- Both P4 families rebuilt as 1.0.8 with their own SDK/display configuration;
-  new P4 retains the corrected DSI reference clock.
-- A missing installation file, connection/server failure or rejected network
-  package shows a message and waits for **OK** before restarting. Retry later
-  or use SD; failure does not itself select a new boot image or perform activation.
-- Empty dashboards display **Touch and hold to add widgets**.
-- A panel-only build guide: no CAN, CFS, PTFE splitters, rewinders, bearings or
-  24 V changer power supply. No modified C6 bridge needs to be flashed.
+Some older firmware downloads from this address predate the split between the two products. The `firmwarexl*.ssota` compatibility files belong to PrismFlow and require activation. SnapScreen itself uses the two free packages listed above.
 
 The basic USB-powered panel requires no soldering. A suitable regulated 5 V
 supply and USB data cable are needed; use the exact carrier manual for connectors.
 The final enclosure STL and exact fastener specification are separate mechanical
 deliverables and are not included. Builders purchase their own hardware.
-
-**DIY beta / contest release.** Both families build and pass local installation,
-signature, routing and fault-injection checks. Display, touch and network install
-were reported working on the preceding 1.0.7 new-P4 tester build. The exact free
-1.0.8 binaries still require physical smoke testing on both families. Publishing
-a download is not a claim that every function is qualified on every printer.
-
-This repository name previously hosted the combined project, which is now
-[PrismFlow](https://github.com/AlphaStudioDE/PrismFlow). Reusing the old name stops
-GitHub's automatic redirect. To keep already-installed clients and existing
-download links working, selected historical release assets are mirrored here
-byte-for-byte. **Legacy `firmwarexl*.ssota` and tester-installer assets are retained
-for compatibility only**; they still require the appropriate PrismFlow activation
-and do not unlock changer features for free. Their presence does not change this
-repository's panel-only product scope.
 
 Both projects communicate with the printer over its local API. The contest
 demonstration targets Snapmaker U1. Compatibility with other Klipper/Moonraker

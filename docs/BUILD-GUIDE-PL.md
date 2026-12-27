@@ -1,3 +1,5 @@
+**Aktualna aplikacja** · [SnapScreen XL 1.2.0](https://github.com/AlphaStudioDE/SnapScreen/releases/tag/SnapScreen_1.2.0_firmware). Poniższy opis dotyczy pierwotnego zestawu 1.0.8. Paczka Windows 1.2.0 zachowuje jego kreator USB i zawiera nowe pliki do instalacji offline. Opcja Network pobiera aktualne wydanie. Testy sprzętowe 1.2.0 są jeszcze przed nami.
+
 # SNAPSCREEN XL 1.0.8
 Darmowa wersja konkursowa / Budowa samego panelu
 22 listopada 2026 - publiczne wydanie 1.0.8 / instalacja z sieci lub SD
